@@ -24,7 +24,7 @@ Every Character created in/for/by this game will follow this structure. That bei
 - **magicResist()** : _int_ : Returns the current computed magic resist of the character
 - **accuracy()** : _int_ : Returns the current computed accuracy of the character
 - **evasiveness()** : _int_ : Returns the current computed evasiveness of the character
-- **\*AI(map[y-axis][x-axis], enemies{})** : _{x, y}_ : Takes a two-dimensional array representing the current map (in the form ) and a dictionary containing the list of living enemies and returns a direction in the form of an object containing x and y movement. The enemies object will have an attribute for each enemy named by the position in the form \<y-position>_\<x-position>. Valid values for x and y are -1 to 1. Negative numbers denote leftward and upward movement, while positive numbers denote rightward and downward movement. 0 denotes no movement on that access
+- **\*aiMove(map[y-axis][x-axis], enemies{})** : _{x, y}_ : Takes a two-dimensional array representing the current map (in the form ) and a dictionary containing the list of living enemies and returns a direction in the form of an object containing x and y movement. The enemies object will have an attribute for each enemy named by the position in the form \<y-position>_\<x-position>. Valid values for x and y are -1 to 1. Negative numbers denote leftward and upward movement, while positive numbers denote rightward and downward movement. 0 denotes no movement on that access
 
 ***
 
