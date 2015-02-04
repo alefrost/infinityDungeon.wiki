@@ -1,5 +1,3 @@
-# (De)Buff Object Structure
-
 ## Attributes
 - **name** : _string_ : Name of buff
 - **description** : _string_ : Description of buff
