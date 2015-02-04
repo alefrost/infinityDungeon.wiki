@@ -1,3 +1,5 @@
+Buffs and Debuffs are modifiers that will apply to the characters they are on. This is an easy way to apply health regen, poison, strength boosts, etc.
+
 ## Attributes
 - **name** : _string_ : Name of buff
 - **description** : _string_ : Description of buff
