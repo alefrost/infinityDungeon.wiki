@@ -9,5 +9,7 @@ That being said, as it becomes implemented, there should be pages on the followi
   - Attributes
   - Functions
 - Item Object Structures
+- Buff/Debuff Object Structures
 - Object Interactions
 - Getting started with your own branch!
+  - Main Game Flow
