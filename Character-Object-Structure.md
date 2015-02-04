@@ -1,0 +1,35 @@
+# Character Object Structure
+
+(_This has not yet been implemented, but is a blueprint for where the code is headed_)
+
+Every Character created in/for/by this game will follow this structure. That being said, any amount of custom characters (players, enemies, npc's, etc.) can be created and used in a given game as long as they have these attributes/functions. The goal is to make this as modular as possible
+
+## Attributes
+- **name** : _string_ : The name of the character
+- **display** : _string_ : The ascii character to display on the map for this character
+- **hp** : _int_ : The amount of hit points the character has remaining
+- **weapon** : _object_item_ : The equipped weapon object
+- **inventory** : _array(object_item)_ : List of items the character is holding (not counting the weapon)
+- **gold** : _int_ : Amount of money the player possesses
+- **buffs** : _array(object_buff)_ : List of (de)buffs currently applying to the player
+- **ad** : _int_ : Base attack damage power
+- **def** : _int_ : Base physical defense
+- **ap** : _int_ : Base ability power
+- **mr** : _int_ : Base magic resist (ability defense)
+- **acc** : _int_ : Base accuracy
+- **eva** : _int_ : Base evasive ability
+
+## Functions
+- **adPower()** : _int_ : Returns the current computed attack damage of the character
+- **defense()** : _int_ : Returns the current computed defense of the character
+- **apPower()** : _int_ : Returns the current computed ability power of the character
+- **magicResist()** : _int_ : Returns the current computed magic resist of the character
+- **accuracy()** : _int_ : Returns the current computed accuracy of the character
+- **evasiveness()** : _int_ : Returns the current computed evasiveness of the character
+- **\*AI(map[y-axis][x-axis], enemies{})** : _{x, y}_ : Takes a two-dimensional array representing the current map (in the form ) and a dictionary containing the list of living enemies and returns a direction in the form of an object containing x and y movement. The enemies object will have an attribute for each enemy named by the position in the form \<y-position>_\<x-position>. Valid values for x and y are -1 to 1. Negative numbers denote leftward and upward movement, while positive numbers denote rightward and downward movement. 0 denotes no movement on that access
+
+***
+
+\* Require implementation only for any non-player controlled unit
+
+\** Require implementation only for any player-controlled unit
