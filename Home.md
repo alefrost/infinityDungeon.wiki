@@ -14,5 +14,5 @@ That being said, as it becomes implemented, there should be pages on the followi
 - [Buff/Debuff Object Structures](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
 - Object Interactions
 - Getting started with your own RogueLike!
-  - Main Game Flow & Functions
+  - [Main Game Flow & Functions](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow)
   - Plug and Play! Creating custom objects and functions that utilize the base game engine.
