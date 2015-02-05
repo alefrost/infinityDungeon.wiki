@@ -1,5 +1,3 @@
-(_This has not yet been implemented, but is a blueprint for where the code is headed_)
-
 Every Character created in/for/by this game will follow this structure. That being said, any amount of custom characters (players, enemies, npc's, etc.) can be created and used in a given game as long as they have these attributes/functions. The goal is to make this as modular as possible
 
 ## Attributes
