@@ -1,13 +1,13 @@
 
 - [Home](https://github.com/alefrost/infinityDungeon/wiki/Home)
 - Object Structures
-  - [Character Object Structures](https://github.com/alefrost/infinityDungeon/wiki/Character-Object-Structure)
-  - [Item Object Structures](https://github.com/alefrost/infinityDungeon/wiki/Item-Object-Structure)
-  - [Buff/Debuff Object Structures](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
-- Gameplay
-  - Turn Flow
+  - [Character](https://github.com/alefrost/infinityDungeon/wiki/Character-Object-Structure)
+  - [Item](https://github.com/alefrost/infinityDungeon/wiki/Item-Object-Structure)
+  - [Buff/Debuff](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
+- Program Flow
+  - Page Requirements
+  - Function Call Stack
   - Modular Function Interfaces
-  - Features & Requirements
 - Map Generation
   - Binary Trees
   - Unit Placement
