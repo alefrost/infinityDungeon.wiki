@@ -10,7 +10,7 @@ That being said, as it becomes implemented, there should be pages on the followi
   - intelligent character placement
 - AI Algorithms
 - [Character Object Structures](https://github.com/alefrost/infinityDungeon/wiki/Character-Object-Structure)
-- Item Object Structures
+- [Item Object Structures](https://github.com/alefrost/infinityDungeon/wiki/Item-Object-Structure)
 - [Buff/Debuff Object Structures](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
 - Object Interactions
 - Getting started with your own RogueLike!
