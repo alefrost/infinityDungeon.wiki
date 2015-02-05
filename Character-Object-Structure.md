@@ -14,6 +14,14 @@ Every Character created in/for/by this game will follow this structure. That bei
 - **mr** : _int_ : Base magic resist (ability defense)
 - **acc** : _int_ : Base accuracy
 - **eva** : _int_ : Base evasive ability
+- **head** : _object_item_ : Item worn on head
+- **chest** : _object_item_ : Item worn on chest
+- **hands** : _object_item_ : Item worn on hands
+- **legs** : _object_item_ : Item worn on legs
+- **feet** : _object_item_ : Item worn on feet
+- **x** : _int_ : x coordinate of position
+- **y** : _int_ : y coordinate of position
+- **level** : _int_ : Character's current level
 
 ## Functions
 - **adPower()** : _int_ : Returns the current computed attack damage of the character
