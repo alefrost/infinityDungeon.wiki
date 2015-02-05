@@ -4,8 +4,8 @@
   - [Character](https://github.com/alefrost/infinityDungeon/wiki/Character-Object-Structure)
   - [Item](https://github.com/alefrost/infinityDungeon/wiki/Item-Object-Structure)
   - [Buff/Debuff](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
-- Program Flow
-  - Page Requirements
+- [Program Flow](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow)
+  - [Page Requirements](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow)
   - Function Call Stack
   - Modular Function Interfaces
 - Map Generation
