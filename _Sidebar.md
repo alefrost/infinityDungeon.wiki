@@ -6,7 +6,7 @@
   - [Buff/Debuff](https://github.com/alefrost/infinityDungeon/wiki/(De)Buff-Object-Structure)
 - [Program Flow](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow)
   - [Page Requirements](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow)
-  - Function Call Stack
+  - [Function Call Stack](https://github.com/alefrost/infinityDungeon/wiki/Program-Flow#function-call-stack)
   - Modular Function Interfaces
 - Map Generation
   - Binary Trees
