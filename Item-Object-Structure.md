@@ -1,3 +1,5 @@
+_**NOTE**: this page outlines my plans for implementing this structure. It currently does not exist, but I hope to do it soon!_
+
 Items include anything that the player can hold in their inventory, wield, wear, etc.
 
 ## Attributes
