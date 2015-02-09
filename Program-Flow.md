@@ -53,4 +53,4 @@ This is the order of functions called in the game loop:
 ## Game Loop:
 There is a **keyup** event listener that attempts to move the player when an arrow key is pressed, it then proceeds to move all ai controlled characters on the map. This is where any code that should execute each turn should be placed.
 
-`$(document).keyup(function(event) { ... } );`
+`$(document).keydown(function(event) { ... } );`
