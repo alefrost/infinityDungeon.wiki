@@ -1,3 +1,5 @@
+_**NOTE**: this page outlines my plans for implementing this structure. It currently does not exist, but I hope to do it soon!_
+
 Buffs and Debuffs are modifiers that will apply to the characters they are on. This is an easy way to apply health regen, poison, strength boosts, etc.
 
 ## Attributes
