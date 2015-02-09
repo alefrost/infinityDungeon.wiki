@@ -1,3 +1,5 @@
+_**NOTE**: this page outlines my plans for implementing this structure. It currently does not exist, but I hope to do it soon!_
+
 Every Character created in/for/by this game will follow this structure. That being said, any amount of custom characters (players, enemies, npc's, etc.) can be created and used in a given game as long as they have these attributes/functions. The goal is to make this as modular as possible
 
 ## Attributes
