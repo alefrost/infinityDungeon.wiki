@@ -1,4 +1,5 @@
 # Welcome to the infinityDungeon wiki!
+Check out the game progress [here](http://alefrost.github.io/infinityDungeon/)!
 
 The goal of this project is to create a basic modular roguelike game engine in javascript that can be easily customized for a variety of experiences.
 
