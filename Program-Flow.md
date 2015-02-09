@@ -7,7 +7,7 @@
 - `<div id="canvas" class="map"></div>`
 - (_optional_) `<div id="debug"></div>`
 
-### Javascript Global Variables - [`Game.js`](https://github.com/alefrost/infinityDungeon/blob/gh-pages/game.js)
+### Javascript Global Variables - [`Game.js`](https://github.com/alefrost/infinityDungeon/blob/gh-pages/js/game.js)
 - **ROWS** : Number of rows in the game map
 - **COLS** : Number of columns in the game map
 - **ACTORS** : Number of characters to place in the game map; includes player and enemies
